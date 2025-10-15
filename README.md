@@ -1,5 +1,6 @@
 
 # 💳 Credit Card Fraud Detection using Machine Learning & Flask
+          # 94% Logistic regression accuracy
 
 This project is a **Machine Learning-based Fraud Detection System** that predicts whether a credit card transaction is **legitimate** or **fraudulent**.  
 It uses a **Logistic Regression model** trained on the famous `creditcard.csv` dataset and is deployed through a **Flask web application**.
